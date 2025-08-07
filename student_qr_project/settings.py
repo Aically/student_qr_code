@@ -8,7 +8,8 @@ DEBUG = False
 import os
 SECRET_KEY = os.environ.get('SECRET_KEY', 'dummy_key_for_local')
 
-ALLOWED_HOSTS = ['student_list.onrender.com']
+ALLOWED_HOSTS = ['student-qr-code-djnb.onrender.com', '127.0.0.1', 'localhost']
+
 
 STATIC_URL = '/static/'
 STATIC_ROOT = BASE_DIR / 'staticfiles'

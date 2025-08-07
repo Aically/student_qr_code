@@ -28,3 +28,6 @@ def generate_qr(request, student_id):
 def student_profile(request, student_id):
     student = get_object_or_404(Student, pk=student_id)
     return render(request, 'schoolapp/student_profile.html', {'student': student})
+
+student_url = f"https://your-app-name.onrender.com/student/{Student.id}/"
+qr = qrcode.make(student_url)
